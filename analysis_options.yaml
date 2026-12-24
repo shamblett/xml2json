@@ -10,7 +10,6 @@ analyzer:
   exclude:
     - test/issues/**
     - test/xml2json_test_strings.dart
-    -
 dart_code_metrics:
   exclude:
     metrics:
