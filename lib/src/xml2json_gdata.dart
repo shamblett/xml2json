@@ -49,7 +49,7 @@ class _Xml2JsonGData {
           obj[_marker] = <dynamic>[obj[_marker], nodeData];
         } else {
           if ((obj as Map).containsKey(_marker)) {
-            obj[_marker] = obj[_marker] + nodeData;
+            obj[_marker] = _Xml2JsonUtils.joinQuoted(obj[_marker], nodeData);
           } else {
             obj[_marker] = nodeData;
           }
