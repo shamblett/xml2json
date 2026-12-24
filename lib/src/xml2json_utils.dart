@@ -26,6 +26,11 @@ class _Xml2JsonUtils {
     return text1;
   }
 
+  /// Join two quoted JSON strings into one, for text that is split by a
+  /// child element, a comment or a CDATA section.
+  static String joinQuoted(String first, String second) =>
+      first.substring(0, first.length - 1) + second.substring(1);
+
   /// Turn the processing node into a map of values.
   static Map<String, String> mapProcessingNode(String text) {
     final nodeMap = <String, String>{};
