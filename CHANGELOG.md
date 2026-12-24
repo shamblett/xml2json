@@ -1,3 +1,6 @@
+## 6.3.0
+- [PR 79](https://github.com/shamblett/xml2json/pull/79)
+
 ## 6.2.9
 - [Issue 77](https://github.com/shamblett/xml2json/issues/77)
 
