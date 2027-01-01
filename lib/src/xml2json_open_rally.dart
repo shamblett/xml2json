@@ -71,7 +71,10 @@ class _Xml2JsonOpenRally {
           }
           ret.addAll({_toJsonString(node.name.local): children});
         } else if (recursiveRet is String) {
-          childrenString = _toJsonString(recursiveRet);
+          final text = _toJsonString(recursiveRet);
+          childrenString = childrenString.isEmpty
+              ? text
+              : _Xml2JsonUtils.joinQuoted(childrenString, text);
         }
       }
 
