@@ -5,18 +5,18 @@ DocumentName: xml2json
 DocumentNamespace: https://pub.dev/packages/xml2json
 LicenseListVersion: 3.8
 Creator: Tool: https://pub.dev/packages/sbom
-Created: 2026-12-24T14:44:53Z
+Created: 2027-01-01T10:53:08Z
 
 
 PackageName: xml2json
 SPDXID: SPDXRef-Package-xml2json
-PackageVersion: 6.3.0
+PackageVersion: 6.4.0
 PackageFileName: xml2json
 PackageSupplier: NOASSERTION
 PackageOriginator: NOASSERTION
 PackageDownloadLocation: https://pub.dev/packages/xml2json
 FilesAnalyzed: true
-PackageVerificationCode: 27f47d1bcd2ac36d5e43a3a2d1217eaa11f98c91
+PackageVerificationCode: 7945dc361f88efb631fd742cf7dc4f8c0ea19c73
 PackageHomePage: https://pub.dev/packages/xml2json
 PackageLicenseConcluded: MIT
 PackageLicenseInfoFromFiles: NOASSERTION
@@ -46,7 +46,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_exception.dart
 SPDXID: SPDXRef-xml2json-exception-2
 FileType: SOURCE
-FileChecksum: SHA1: 531c56f75f51111d06f0dc81eb76255484b69754
+FileChecksum: SHA1: a3eae89df32c0c9b36280e8fab01481e5eeabe89
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -55,7 +55,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_gdata.dart
 SPDXID: SPDXRef-xml2json-gdata-3
 FileType: SOURCE
-FileChecksum: SHA1: 5df880ab973c5511f56bd5d85697ac7dbaefaf1a
+FileChecksum: SHA1: 4fd9f1ed3bc4ffbbca542e52363e587648cead4a
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -64,7 +64,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_open_rally.dart
 SPDXID: SPDXRef-xml2json-open-rally-4
 FileType: SOURCE
-FileChecksum: SHA1: d65decad89038228a5af6e838b452e6be2a7ea58
+FileChecksum: SHA1: a48ebc295df83b34d83f4da6413bd2d380d62e15
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -73,7 +73,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_parker.dart
 SPDXID: SPDXRef-xml2json-parker-5
 FileType: SOURCE
-FileChecksum: SHA1: a3eae89df32c0c9b36280e8fab01481e5eeabe89
+FileChecksum: SHA1: f62999ffc562158a2b926a300c7a99e47e3fff63
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -82,7 +82,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_parker_with_attrs.dart
 SPDXID: SPDXRef-xml2json-parker-with-attrs-6
 FileType: SOURCE
-FileChecksum: SHA1: 4fd9f1ed3bc4ffbbca542e52363e587648cead4a
+FileChecksum: SHA1: 77a987f317a13ee2dde65063435e62a66e6496c3
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -91,7 +91,7 @@ FileCopyrightText: NOASSERTION
 FileName: lib/src/xml2json_utils.dart
 SPDXID: SPDXRef-xml2json-utils-7
 FileType: SOURCE
-FileChecksum: SHA1: ee1b0c2ed92d8910a97dce9943b7a86c9eacea2a
+FileChecksum: SHA1: d403c58926032a24ae9ba151735cbdaa6b6c2ddc
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION
@@ -109,7 +109,7 @@ FileCopyrightText: NOASSERTION
 FileName: pubspec.yaml
 SPDXID: SPDXRef-pubspec-9
 FileType: TEXT
-FileChecksum: SHA1: bfbe71dabfbd864e0ca2137196d8e1e5cb6f4f8b
+FileChecksum: SHA1: 6ae4ab457191ae5f250501e36c8eba215307654b
 LicenseConcluded: NOASSERTION
 LicenseInfoInFile: NOASSERTION
 FileCopyrightText: NOASSERTION

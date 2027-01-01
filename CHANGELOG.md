@@ -1,3 +1,7 @@
+## 6.4.0
+- [PR 81](https://github.com/shamblett/xml2json/pull/81)
+- [PR 82](https://github.com/shamblett/xml2json/pull/82)
+
 ## 6.3.0
 - [PR 79](https://github.com/shamblett/xml2json/pull/79)
 
