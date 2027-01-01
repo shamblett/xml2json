@@ -66,7 +66,7 @@ class _Xml2JsonParker {
   /// 解析XmlText节点
   void _parseXmlTextNode(dynamic node, dynamic obj, dynamic nodeName) {
     final sanitisedNodeData = _Xml2JsonUtils.escapeTextForJson(
-      node.children[0].text,
+      _Xml2JsonUtils.textOf(node),
     );
     var nodeData = '"$sanitisedNodeData"';
     if (nodeData.isEmpty) {

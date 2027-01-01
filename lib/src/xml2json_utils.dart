@@ -26,6 +26,13 @@ class _Xml2JsonUtils {
     return text1;
   }
 
+  /// All the text of an element, which is split into several nodes by child
+  /// elements, comments and CDATA sections.
+  static String textOf(XmlNode node) => node.children
+      .where((child) => child is XmlText || child is XmlCDATA)
+      .map((child) => child.value)
+      .join();
+
   /// Join two quoted JSON strings into one, for text that is split by a
   /// child element, a comment or a CDATA section.
   static String joinQuoted(String first, String second) =>

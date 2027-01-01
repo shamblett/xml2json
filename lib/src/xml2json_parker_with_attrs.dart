@@ -107,7 +107,7 @@ class _Xml2JsonParkerWithAttrs {
     List<String>? array,
   }) {
     final sanitisedNodeData = _Xml2JsonUtils.escapeTextForJson(
-      node.children[0].text,
+      _Xml2JsonUtils.textOf(node),
     );
     var nodeData = '"$sanitisedNodeData"';
     if (nodeData.isEmpty) {
