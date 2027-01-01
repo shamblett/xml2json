@@ -277,10 +277,21 @@ void main() {
         isNot(throwsA(const TypeMatcher<FormatException>())),
       );
     });
+    test('OpenRally escapes text only once', () {
+      final transformer = Xml2Json();
+      for (final MapEntry(key: xml, value: text) in {
+        '<a><![CDATA[say "hi" \\ bye]]></a>': 'say "hi" \\ bye',
+        '<a>&lt;b&gt; &amp;</a>': '<b> &',
+      }.entries) {
+        transformer.parse(xml);
+
+        expect(jsonDecode(transformer.toOpenRally()), {'a': text}, reason: xml);
+      }
+    });
   });
 
-  /* Group 7 - Text that is split by child elements */
-  group('Text that is split by child elements - ', () {
+  /* Group 7 - Text splitting */
+  group('Text splitting - ', () {
     const texts = {
       '<p>Hello <b>big</b> world</p>': 'Hello  world',
       '<p>1<!-- comment -->2</p>': '12',
@@ -289,6 +300,7 @@ void main() {
       '<p>"a" <b>b</b> c\\d</p>': r'"a"  c\d',
     };
 
+    // Text that is split by child elements
     texts.forEach((xml, text) {
       test('Badgerfish $xml', () {
         final xmlParser = Xml2Json()..parse(xml);
@@ -299,6 +311,20 @@ void main() {
         final xmlParser = Xml2Json()..parse(xml);
         expect(jsonDecode(xmlParser.toGData())['p'][r'$t'], text);
       });
+    });
+    test('Text split by comments and CDATA sections is kept', () {
+      final transformer = Xml2Json();
+      for (final xml in [
+        '<a>foo<!--c-->bar</a>',
+        '<a><![CDATA[foo]]><![CDATA[bar]]></a>',
+        '<a>foo<![CDATA[bar]]></a>',
+      ]) {
+        transformer.parse(xml);
+
+        expect(transformer.toParker(), '{"a": "foobar"}', reason: xml);
+        expect(transformer.toParkerWithAttrs(), '{"a": "foobar"}', reason: xml);
+        expect(transformer.toOpenRally(), '{"a": "foobar"}', reason: xml);
+      }
     });
   });
 }
