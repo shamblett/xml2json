@@ -86,10 +86,9 @@ class _Xml2JsonOpenRally {
         ret.addAll({_toJsonString(node.name.local): null});
       }
       return ret;
-    } else if (node is XmlText) {
-      return node.toString();
-    } else if (node is XmlCDATA) {
-      return _Xml2JsonUtils.escapeTextForJson(node.value);
+    } else if (node is XmlText || node is XmlCDATA) {
+      // Escaped for JSON by _toJsonString.
+      return node.value as String;
     } else {
       return true;
     }
