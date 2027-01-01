@@ -277,6 +277,17 @@ void main() {
         isNot(throwsA(const TypeMatcher<FormatException>())),
       );
     });
+    test('OpenRally escapes text only once', () {
+      final transformer = Xml2Json();
+      for (final MapEntry(key: xml, value: text) in {
+        '<a><![CDATA[say "hi" \\ bye]]></a>': 'say "hi" \\ bye',
+        '<a>&lt;b&gt; &amp;</a>': '<b> &',
+      }.entries) {
+        transformer.parse(xml);
+
+        expect(jsonDecode(transformer.toOpenRally()), {'a': text}, reason: xml);
+      }
+    });
   });
 
   /* Group 7 - Text splitting */
